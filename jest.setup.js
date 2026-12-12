@@ -63,6 +63,11 @@ jest.mock('@react-native-community/netinfo', () =>
   require('@react-native-community/netinfo/jest/netinfo-mock'),
 );
 
+// Mock react-native-safe-area-context
+jest.mock('react-native-safe-area-context', () =>
+  require('react-native-safe-area-context/jest/mock').default,
+);
+
 // Mock react-native-vector-icons/Feather so component tests render clean accessible icons
 jest.mock('react-native-vector-icons/Feather', () => {
   const React = require('react');

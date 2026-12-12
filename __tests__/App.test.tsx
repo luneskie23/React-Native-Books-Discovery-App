@@ -1,13 +1,13 @@
-/**
- * @format
- */
-
 import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
+import { render, waitFor } from '@testing-library/react-native';
 import App from '../App';
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
+describe('App', () => {
+  it('renders the auth flow once initial session restore completes', async () => {
+    const { getByTestId } = await render(<App />);
+
+    await waitFor(() => {
+      expect(getByTestId('login-submit-button')).toBeTruthy();
+    });
   });
 });
