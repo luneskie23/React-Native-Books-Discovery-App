@@ -197,7 +197,7 @@ export const LoginScreen: React.FC<Props> = ({ navigation, route }) => {
                   testID="login-username-input"
                   label="Username"
                   icon="user"
-                  placeholder="Enter your DummyJSON username"
+                  placeholder="Enter your username"
                   value={value}
                   onChangeText={onChange}
                   error={errors.username?.message}
