@@ -175,15 +175,9 @@ I chose `createAsyncThunk` over RTK Query or Redux-Saga because the **Offline-fi
 
 ## Screenshots
 
-Capture and place screenshots in `docs/screenshots/` before final submission:
-
-| Screen | Description | File Path |
-| --- | --- | --- |
-| Login | DummyJSON sign-in form with Zod validation & dark mode toggle | `docs/screenshots/01-login.png` |
-| Home | Open Library book cards, subject chips, and user greeting | `docs/screenshots/02-home.png` |
-| Details | Book details loaded by `bookId` with synopsis & favourite toggle | `docs/screenshots/03-details.png` |
-| Favourites | Saved reading list persisted across restarts | `docs/screenshots/04-favourites.png` |
-| Offline-first | Offline banner + cached book list & favourites with no network | `docs/screenshots/05-offline.png` |
+| Login | Home | Details | Favourites | Offline-First |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Login](docs/screenshots/01-login.png) | ![Home](docs/screenshots/02-home.png) | ![Details](docs/screenshots/03-details.png) | ![Favourites](docs/screenshots/04-favourites.png) | ![Offline](docs/screenshots/05-offline.png) |
 
 ---
 
