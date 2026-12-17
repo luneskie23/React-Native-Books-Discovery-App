@@ -237,16 +237,6 @@ export const LoginScreen: React.FC<Props> = ({ navigation, route }) => {
               style={styles.submitButton}
             />
 
-            <Text
-              style={[
-                theme.typography.caption,
-                styles.helperText,
-                { color: theme.colors.textMuted },
-              ]}>
-              Tip: DummyJSON test accounts (e.g. username "emilys") are
-              documented in the README.
-            </Text>
-
             <View style={styles.footerRow}>
               <Text
                 style={[
@@ -336,10 +326,6 @@ const styles = StyleSheet.create({
   },
   submitButton: {
     marginTop: 8,
-  },
-  helperText: {
-    textAlign: 'center',
-    marginTop: 14,
   },
   footerRow: {
     flexDirection: 'row',
